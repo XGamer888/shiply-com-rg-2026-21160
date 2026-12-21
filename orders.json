@@ -4,7 +4,7 @@
     "statusClass": "in_attesa",
     "sender": "Marco Martin Gauglitz, Ellernring 42, 18209 Bad Doberan, Germania",
     "receiver": "Stefano Galli, Via Luigi Bay 40, 29121 Piacenza, Italia",
-    "price": "547,00 €",
+    "price": "5.500,00 €",
     "description": "Produttore: Kawasaki<br>Modello: ZXR 750 K<br>Numero di telaio: ZX750K001941<br>Prima immatricolazione: 06/1994<br>Chilometraggio secondo il precedente proprietario: 41.157 km<br>Potenza: 72 kW (98 PS)<br>Cilindrata: 749 cm³<br>Colore: Verde<br><br>La moto è completamente funzionante, senza cadute o incidenti.<br>Tutti i documenti e le chiavi sono inclusi.",
     "address": "Stefano Galli<br>Via Luigi Bay 40<br>29121 Piacenza<br>Italia<br>Telefono: +39 335 7089595",
     "documents": [
@@ -14,7 +14,7 @@
       { "name": "Termini e condizioni", "url": "docs/Terms.pdf" }
     ],
     "orderDate": "18-12-2026",
-    "deliveryDate": "23-12-2026",
+    "deliveryDate": "24-12-2026 🕒 15:00h",
     "pickup": { "street": "", "postal_code": "", "city": "", "country": "", "lat": "", "lng": "" },
     "delivery": {
       "street": "",
